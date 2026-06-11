@@ -108,7 +108,7 @@ https://ai-krishi-sahayak-chatbot.onrender.com/login
 </tr>
 
 <tr>
-<td colspan="2" align="center">
+<td width = "50%" valign = "top">
 
 ### 🎯 Coming Soon...
 
@@ -131,6 +131,5 @@ project = {
 **Stay Tuned! 👀**
 
 </td>
-</tr>
 
 </table>
